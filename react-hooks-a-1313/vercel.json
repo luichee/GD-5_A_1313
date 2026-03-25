@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/react-hooks-a-1313/$1" }
+  ]
+}
